@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/assets/eager-banner.svg" alt="Eager — your AI, your personality, your continuity" width="960"></p>
 
-<p align="center"><img src="https://img.shields.io/badge/status-concept%20%2F%20planning-8b5cf6?style=flat-square" alt="Concept and planning"></p>
+<p align="center"><img src="docs/assets/badge-concept.svg" alt="Concept and planning"></p>
 
 ## 🚀 Quick Start — concept preview
 
