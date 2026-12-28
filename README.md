@@ -4,7 +4,7 @@
 
 ## 🚀 Quick Start — concept preview
 
-Eager is currently a concept and architecture project, not a released application. There is no qualified installer or runtime yet. [Review the concept below](#current-concept-direction) or [download the source](https://github.com/KennethJSmithDev/Eager/archive/refs/heads/main.zip) to inspect the repository.
+Eager is currently a concept and architecture project, not a released application. There is no qualified installer or runtime yet. [Read the concept specification](CONCEPT.md) or [download the source](https://github.com/KennethJSmithDev/Eager/archive/refs/heads/main.zip) to inspect the repository.
 
 **Your AI. Your personality. Your continuity.**
 
