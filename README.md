@@ -1,4 +1,10 @@
-# Eager
+<p align="center"><img src="docs/assets/eager-banner.svg" alt="Eager — your AI, your personality, your continuity" width="960"></p>
+
+<p align="center"><img src="https://img.shields.io/badge/status-concept%20%2F%20planning-8b5cf6?style=flat-square" alt="Concept and planning"></p>
+
+## 🚀 Quick Start — concept preview
+
+Eager is currently a concept and architecture project, not a released application. There is no qualified installer or runtime yet. [Review the concept below](#current-concept-direction) or [download the source](https://github.com/KennethJSmithDev/Eager/archive/refs/heads/main.zip) to inspect the repository.
 
 **Your AI. Your personality. Your continuity.**
 
